@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horario · DHBW Ravensburg · Verano 2026</title>
+<style>
+  :root{
+    --des:#0f766e; --desbg:#ccfbf1; --desbd:#5eead4;
+    --biz:#b45309; --bizbg:#fef3c7; --bizbd:#fcd34d;
+    --ger:#6d28d9; --gerbg:#ede9fe; --gerbd:#c4b5fd;
+    --clash:#dc2626; --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb; --bg:#f8fafc;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.4}
+  header{padding:24px 20px 8px;max-width:1200px;margin:0 auto}
+  h1{margin:0 0 4px;font-size:24px}
+  .sub{color:var(--muted);font-size:14px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 20px 60px}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+  .chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:#fff}
+  .dot{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .callout{background:#fff;border:1px solid var(--line);border-left:4px solid var(--clash);border-radius:10px;padding:14px 16px;margin:12px 0 24px}
+  .callout h3{margin:0 0 8px;font-size:15px;color:var(--clash)}
+  .callout ul{margin:0;padding-left:18px;font-size:13.5px}
+  .callout li{margin:3px 0}
+  .weeknav{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line)}
+  .weeknav button{font:inherit;font-size:12px;padding:5px 10px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;color:var(--muted)}
+  .weeknav button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .week{margin:22px 0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .week h2{margin:0;font-size:14px;padding:12px 16px;background:#f1f5f9;border-bottom:1px solid var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line)}
+  .day{background:#fff;min-height:70px;padding:8px}
+  .day .dname{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+  .day.today .dname{color:var(--clash);font-weight:700}
+  .ev{border-radius:8px;padding:6px 8px;margin-bottom:6px;font-size:12px;border:1px solid transparent}
+  .ev .t{font-weight:600;font-size:12px}
+  .ev .tm{font-variant-numeric:tabular-nums;font-size:11px;opacity:.85}
+  .ev .meta{font-size:11px;color:#374151;opacity:.9;margin-top:2px}
+  .ev.des{background:var(--desbg);border-color:var(--desbd)}
+  .ev.des .t{color:var(--des)}
+  .ev.biz{background:var(--bizbg);border-color:var(--bizbd)}
+  .ev.biz .t{color:#92400e}
+  .ev.ger{background:var(--gerbg);border-color:var(--gerbd)}
+  .ev.ger .t{color:var(--ger)}
+  .ev.clash{border:2px solid var(--clash);box-shadow:0 0 0 1px #fff inset}
+  .badge{display:inline-block;font-size:10px;font-weight:700;color:#fff;background:var(--clash);border-radius:5px;padding:1px 5px;margin-top:4px}
+  .badge.ovl{background:#7c3aed}
+  .empty{color:#cbd5e1;font-size:12px}
+  footer{max-width:1200px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:12px}
+  footer code{background:#eef2f7;padding:1px 5px;border-radius:4px}
+  @media (max-width:820px){.grid{grid-template-columns:1fr}.day{min-height:0}}
+  @media print{.weeknav{display:none}.week{break-inside:avoid;box-shadow:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Horario · Intercambio DHBW Ravensburg</h1>
+  <div class="sub">Verano 2026 (jul–sep) · Domingo Urrutia · <b>Diseño Grupo A</b> + programa común ISP (eventos rojos). Business: los 3 paths comparten este programa, así que sirve para cualquiera.</div>
+  <div class="legend">
+    <span class="chip"><span class="dot" style="background:#0f766e"></span> Diseño (Media Design)</span>
+    <span class="chip"><span class="dot" style="background:#b45309"></span> Programa común / Business</span>
+    <span class="chip"><span class="dot" style="background:#6d28d9"></span> Alemán (noche)</span>
+    <span class="chip"><span class="dot" style="background:#dc2626;border-radius:3px"></span> ⚠ Choque</span>
+    <span class="chip"><span class="dot" style="background:#7c3aed"></span> 2 clases a la vez (elige)</span>
+  </div>
+</header>
+<div class="wrap">
+  <div class="callout">
+    <h3>⚠ Tus 4 choques Business ↔ Diseño (todos en agosto, iguales en los 3 paths)</h3>
+    <ul>
+      <li><b>Lun 10 ago (tarde):</b> Eventmanagement 13:15–17:15 vs. EMD 3D-Design 13:45–17:00</li>
+      <li><b>Mar 11 ago (tarde):</b> Eventmanagement 13:15–17:15 vs. EMD 3D-Design / P2 Workshop 13:45–17:00</li>
+      <li><b>Mar 18 ago (mañana):</b> Eventmanagement 09:00–13:00 vs. EMD Motion Design 09:15–12:30</li>
+      <li><b>Lun 24 ago (tarde):</b> Eventmanagement 13:15–16:15 vs. P2 Präsentation 13:45–17:00</li>
+    </ul>
+  </div>
+  <div class="weeknav" id="nav"></div>
+  <div id="cal"></div>
+</div>
+<footer>
+  <p><b>Notas:</b> El calendario "Internationals 26" es el máster del programa (todos los grupos). Aquí está filtrado a <b>tus ramos</b> y a <b>Grupo A</b>. Los días marcados <span class="badge ovl" style="color:#fff">elige</span> tienen dos ramos tuyos a la misma hora (p. ej. EMD y P2) — asistes a uno según tu plan. Alemán es de noche y nunca choca con Diseño. Horas de Diseño en bloques estándar 09:15–12:30 / 13:45–17:00.</p>
+  <p>Salas: <code>MP2-2.14</code> Seminarraum · <code>MP2-4.01</code> Senatssaal · <code>RS19-2.11</code> Seminarraum (alemán) · <code>MS M-Lab</code> / <code>MS 210/Kino</code> / <code>MS 210/Saal</code> / <code>Atelier Schussenstrasse</code> / <code>Projektraum</code> (Diseño).</p>
+</footer>
+<script>
+// cat: des=Diseño, biz=Business/común, ger=Alemán | clash: choque Business↔Diseño | ovl: dos ramos tuyos a la vez
+const E = [
+ // ---- BUSINESS / PROGRAMA COMÚN (rojo) ----
+ {d:"07-01",s:"08:00",e:"20:00",c:"biz",t:"Arrival Day",m:"Llegada / registro",r:""},
+ {d:"07-02",s:"09:00",e:"13:00",c:"biz",t:"Introduction",m:"Orientación",r:"MP2-4.01 Senatssaal"},
+ {d:"07-03",s:"10:00",e:"11:45",c:"biz",t:"Registration in the City",m:"Trámite ciudad",r:""},
+ {d:"07-06",s:"12:30",e:"13:15",c:"biz",t:"Introduction part 2: Living in Germany",m:"",r:"MP2-2.14"},
+ {d:"07-08",s:"09:00",e:"17:15",c:"biz",t:"Cultural Aspects of Germany",m:"",r:"MP2-2.14"},
+ {d:"07-09",s:"09:00",e:"17:15",c:"biz",t:"Cultural Aspects of Germany",m:"",r:"MP2-2.14"},
+ {d:"07-15",s:"08:30",e:"18:30",c:"biz",t:"Excursion",m:"Excursión",r:""},
+ {d:"07-16",s:"13:00",e:"18:00",c:"biz",t:"Academic Writing (Research)",m:"Introduction to Research & Academic Writing",r:"MP2-2.14"},
+ {d:"07-17",s:"08:00",e:"13:00",c:"biz",t:"Academic Writing (Research)",m:"",r:"MP2-2.14"},
+ {d:"07-17",s:"14:00",e:"17:15",c:"biz",t:"Academic Writing (Research)",m:"",r:"MP2-2.14"},
+ {d:"07-27",s:"09:00",e:"12:00",c:"biz",t:"Rutenfest",m:"Streetparade centro",r:""},
+ {d:"08-10",s:"13:15",e:"17:15",c:"biz",t:"Eventmanagement & project work",m:"",r:"MP2-2.14",clash:1},
+ {d:"08-11",s:"13:15",e:"17:15",c:"biz",t:"Eventmanagement & project work",m:"",r:"MP2-2.14",clash:1},
+ {d:"08-14",s:"13:15",e:"17:15",c:"biz",t:"Eventmanagement & project work",m:"",r:"MP2-2.14"},
+ {d:"08-18",s:"09:00",e:"13:00",c:"biz",t:"Eventmanagement & project work",m:"",r:"MP2-2.14",clash:1},
+ {d:"08-24",s:"13:15",e:"16:15",c:"biz",t:"Eventmanagement & project work",m:"",r:"MP2-2.14",clash:1},
+ // ---- ALEMÁN (noche) ----
+ {d:"07-08",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-09",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-14",s:"18:00",e:"20:15",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-16",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-21",s:"18:00",e:"20:15",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-22",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-23",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 1",m:"",r:"RS19-2.11"},
+ {d:"07-28",s:"18:00",e:"19:00",c:"ger",t:"Examen · Alemán part 1",m:"",r:"RS19-2.11"},
+ {d:"08-24",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"08-25",s:"18:00",e:"20:15",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"08-26",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"08-31",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"09-01",s:"18:00",e:"20:15",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"09-02",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"09-07",s:"18:15",e:"20:30",c:"ger",t:"German for Beginners · part 2",m:"",r:"RS19-2.11"},
+ {d:"09-08",s:"18:15",e:"19:15",c:"ger",t:"Examen · Alemán part 2",m:"",r:"RS19-2.11"},
+ // ---- DISEÑO · EGG Drawing & Printmaking (Cazalek · Grupo A) ----
+ {d:"07-13",s:"09:15",e:"12:30",c:"des",t:"EGG · Drawing & Printmaking",m:"Cazalek · Grupo A",r:"Projektraum"},
+ {d:"07-13",s:"13:45",e:"17:00",c:"des",t:"EGG · Drawing & Printmaking",m:"Cazalek · Grupo A",r:"Atelier Schussenstrasse"},
+ {d:"07-14",s:"09:15",e:"12:30",c:"des",t:"EGG · Drawing & Printmaking",m:"Cazalek · Grupo A",r:"Projektraum"},
+ {d:"07-14",s:"13:45",e:"17:00",c:"des",t:"EGG · Drawing & Printmaking",m:"Cazalek · Grupo A",r:"Projektraum"},
+ // ---- DISEÑO · EMD 3D-Design (Witte · MS M-Lab) ----
+ {d:"07-23",s:"09:15",e:"12:30",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab"},
+ {d:"07-23",s:"13:45",e:"17:00",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab"},
+ {d:"07-24",s:"09:15",e:"12:30",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab",ovl:1},
+ {d:"07-24",s:"13:45",e:"17:00",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab",ovl:1},
+ {d:"08-10",s:"09:15",e:"12:30",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab"},
+ {d:"08-10",s:"13:45",e:"17:00",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab",clash:1},
+ {d:"08-11",s:"09:15",e:"12:30",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab",ovl:1},
+ {d:"08-11",s:"13:45",e:"17:00",c:"des",t:"EMD · 3D-Design",m:"Witte",r:"MS M-Lab",clash:1,ovl:1},
+ // ---- DISEÑO · EMD Motion Design (Viellehner · MS 210/Kino) ----
+ {d:"08-17",s:"09:15",e:"12:30",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ {d:"08-17",s:"13:45",e:"17:00",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ {d:"08-18",s:"09:15",e:"12:30",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino",clash:1},
+ {d:"08-18",s:"13:45",e:"17:00",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ {d:"08-19",s:"09:15",e:"12:30",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ {d:"08-19",s:"13:45",e:"17:00",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ {d:"08-20",s:"09:15",e:"12:30",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ {d:"08-20",s:"13:45",e:"17:00",c:"des",t:"EMD · Motion Design",m:"Viellehner",r:"MS 210/Kino"},
+ // ---- DISEÑO · P2 Graphic Design Project (Grupo A) ----
+ {d:"07-07",s:"09:15",e:"12:30",c:"des",t:"P2 · Workshop Concept",m:"Koop",r:"MS M-Lab"},
+ {d:"07-07",s:"13:45",e:"17:00",c:"des",t:"P2 · Workshop Concept",m:"Koop",r:"MS M-Lab"},
+ {d:"07-21",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Rathgeb",r:"Atelier Schussenstrasse"},
+ {d:"07-21",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Rathgeb",r:"Atelier Schussenstrasse"},
+ {d:"07-24",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Hennig",r:"Atelier Schussenstrasse",ovl:1},
+ {d:"07-24",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Hennig",r:"Atelier Schussenstrasse",ovl:1},
+ {d:"07-29",s:"09:15",e:"12:30",c:"des",t:"P2 · Presentation of Concept",m:"Hennig, Koop",r:"MS 210/Saal"},
+ {d:"07-29",s:"13:45",e:"17:00",c:"des",t:"P2 · Presentation of Concept",m:"Hennig, Koop",r:"MS 210/Saal"},
+ {d:"07-30",s:"09:15",e:"12:30",c:"des",t:"P2 · Presentation of Concept",m:"Hennig, Koop",r:"MS 210/Saal"},
+ {d:"07-30",s:"13:45",e:"17:00",c:"des",t:"P2 · Presentation of Concept",m:"Hennig, Koop",r:"MS 210/Saal"},
+ {d:"08-11",s:"09:15",e:"12:30",c:"des",t:"P2 · Workshop Design Layout",m:"Ferrarelli",r:"Atelier Schussenstrasse",ovl:1},
+ {d:"08-11",s:"13:45",e:"17:00",c:"des",t:"P2 · Workshop Design Layout",m:"Ferrarelli",r:"Atelier Schussenstrasse",clash:1,ovl:1},
+ {d:"08-12",s:"09:15",e:"12:30",c:"des",t:"P2 · Workshop Design Layout",m:"Ferrarelli",r:"Atelier Schussenstrasse"},
+ {d:"08-21",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Apel · Grupo A",r:"Atelier Schussenstrasse"},
+ {d:"08-21",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Apel · Grupo A",r:"Atelier Schussenstrasse"},
+ {d:"08-24",s:"09:15",e:"12:30",c:"des",t:"P2 · Präsentation of Visual Ideas",m:"Rathgeb, Ferrarelli",r:"MS M-Lab"},
+ {d:"08-24",s:"13:45",e:"17:00",c:"des",t:"P2 · Präsentation of Visual Ideas",m:"Rathgeb, Ferrarelli",r:"MS M-Lab",clash:1},
+ {d:"08-25",s:"09:15",e:"12:30",c:"des",t:"P2 · Präsentation of Visual Ideas",m:"Rathgeb, Ferrarelli",r:"MS M-Lab"},
+ {d:"08-25",s:"13:45",e:"17:00",c:"des",t:"P2 · Präsentation of Visual Ideas",m:"Rathgeb, Ferrarelli",r:"MS M-Lab"},
+ {d:"09-01",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Koop",r:"Atelier Schussenstrasse"},
+ {d:"09-01",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Koop",r:"Atelier Schussenstrasse"},
+ {d:"09-09",s:"13:45",e:"17:00",c:"des",t:"P2 · Workshop Realisation",m:"Apel",r:"Atelier Schussenstrasse"},
+ {d:"09-10",s:"09:15",e:"12:30",c:"des",t:"P2 · Workshop Realisation",m:"Apel",r:"Atelier Schussenstrasse"},
+ {d:"09-10",s:"13:45",e:"17:00",c:"des",t:"P2 · Workshop Realisation",m:"Apel",r:"Atelier Schussenstrasse"},
+ {d:"09-23",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Ferrarelli",r:"Atelier Schussenstrasse"},
+ {d:"09-23",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Ferrarelli",r:"Atelier Schussenstrasse"},
+ {d:"09-24",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Rathgeb",r:"Atelier Schussenstrasse"},
+ {d:"09-24",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Rathgeb",r:"Atelier Schussenstrasse"},
+ {d:"09-25",s:"09:15",e:"12:30",c:"des",t:"P2 · Studio Day",m:"Hennig",r:"Atelier Schussenstrasse"},
+ {d:"09-25",s:"13:45",e:"17:00",c:"des",t:"P2 · Studio Day",m:"Hennig",r:"Atelier Schussenstrasse"},
+ {d:"09-28",s:"09:15",e:"12:30",c:"des",t:"P2 · Presentation of Final Design",m:"Rathgeb, Hennig, Koop, Apel",r:"MS 210/Saal"},
+ {d:"09-28",s:"13:45",e:"17:00",c:"des",t:"P2 · Presentation of Final Design",m:"Rathgeb, Hennig, Koop, Apel",r:"MS 210/Saal"},
+ {d:"09-29",s:"09:15",e:"12:30",c:"des",t:"P2 · Presentation of Final Design",m:"Rathgeb, Hennig, Koop, Apel",r:"MS 210/Saal"},
+ {d:"09-29",s:"13:45",e:"17:00",c:"des",t:"P2 · Presentation of Final Design",m:"Rathgeb, Hennig, Koop, Apel",r:"MS 210/Saal"},
+];
+
+const DAYS=["Lun","Mar","Mié","Jue","Vie","Sáb"];
+const MON=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+function dt(md){return new Date(2026,parseInt(md.slice(0,2))-1,parseInt(md.slice(3,5)));}
+function mondayOf(x){const d=new Date(x);const w=(d.getDay()+6)%7;d.setDate(d.getDate()-w);d.setHours(0,0,0,0);return d;}
+function key(d){return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();}
+function label(d){return d.getDate()+" "+MON[d.getMonth()];}
+
+// group events by week-monday
+const weeks={};
+E.forEach(ev=>{const d=dt(ev.d);const m=mondayOf(d);const k=key(m);(weeks[k]=weeks[k]||{mon:m,days:{}});const wd=(d.getDay()+6)%7;if(wd>5)return;(weeks[k].days[wd]=weeks[k].days[wd]||[]).push(ev);});
+const order=Object.values(weeks).sort((a,b)=>a.mon-b.mon);
+
+const cal=document.getElementById('cal'), nav=document.getElementById('nav');
+order.forEach((w,i)=>{
+  const wEnd=new Date(w.mon); wEnd.setDate(wEnd.getDate()+5);
+  const sec=document.createElement('section'); sec.className='week'; sec.id='w'+i;
+  let html='<h2>Semana '+(i+1)+' · '+label(w.mon)+' – '+label(wEnd)+'</h2><div class="grid">';
+  for(let c=0;c<6;c++){
+    const dd=new Date(w.mon); dd.setDate(dd.getDate()+c);
+    html+='<div class="day"><div class="dname">'+DAYS[c]+' '+dd.getDate()+'</div>';
+    const evs=(w.days[c]||[]).sort((a,b)=>a.s.localeCompare(b.s));
+    if(!evs.length){html+='<div class="empty">—</div>';}
+    evs.forEach(ev=>{
+      html+='<div class="ev '+ev.c+(ev.clash?' clash':'')+'">'
+        +'<div class="tm">'+ev.s+'–'+ev.e+'</div>'
+        +'<div class="t">'+ev.t+'</div>'
+        +(ev.m?'<div class="meta">'+ev.m+'</div>':'')
+        +(ev.r?'<div class="meta">📍 '+ev.r+'</div>':'')
+        +(ev.clash?'<span class="badge">⚠ choque Business</span>':'')
+        +(ev.ovl?'<span class="badge ovl">elige (2 ramos)</span>':'')
+        +'</div>';
+    });
+    html+='</div>';
+  }
+  html+='</div>'; sec.innerHTML=html; cal.appendChild(sec);
+  const b=document.createElement('button'); b.textContent=label(w.mon); b.onclick=()=>{document.getElementById('w'+i).scrollIntoView({behavior:'smooth',block:'start'});setActive(i);};
+  nav.appendChild(b);
+});
+function setActive(i){[...nav.children].forEach((b,j)=>b.classList.toggle('active',j===i));}
+if(nav.children.length)setActive(0);
+</script>
+</body>
+</html>
